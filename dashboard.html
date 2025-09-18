@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <link rel="stylesheet" href="css.css">
+<head>
+  <meta charset="UTF-8">
+  <title>Quản lý học sinh</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+  <div class="sidebar">
+    <h2>QLHS</h2>
+    <ul>
+      <li><i class="bx bx-home"></i> Dashboard</li>
+      <li><i class="bx bx-user"></i> Học sinh</li>
+      <li><i class="bx bx-book"></i> Bài tập</li>
+      <li><i class="bx bx-chalkboard"></i> Lớp học</li>
+      <li><i class="bx bx-message"></i> Chat</li>
+      <li><i class="bx bx-check-circle"></i> Điểm danh</li>
+      <li><i class="bx bx-bar-chart"></i> Báo cáo</li>
+    </ul>
+  </div>
+
+  <div class="main">
+    <header>
+      <h1>Hệ thống Quản lý học sinh</h1>
+      <div class="user-info">
+        Xin chào, <b>Admin</b> | <a href="#" class="logout">Đăng xuất</a>
+      </div>
+    </header>
+
+    <section class="stats">
+      <div class="card blue">
+        <i class="bx bx-user"></i>
+        <h3>150</h3>
+        <p>Học sinh</p>
+      </div>
+      <div class="card green">
+        <i class="bx bx-chalkboard"></i>
+        <h3>8</h3>
+        <p>Lớp học</p>
+      </div>
+      <div class="card orange">
+        <i class="bx bx-book"></i>
+        <h3>24</h3>
+        <p>Bài tập</p>
+      </div>
+      <div class="card red">
+        <i class="bx bx-bell"></i>
+        <h3>5</h3>
+        <p>Thông báo</p>
+      </div>
+    </section>
+
+    <section class="quick-actions">
+      <h2>Thao tác nhanh</h2>
+      <div class="actions">
+        <button><i class="bx bx-user-plus"></i> Thêm học sinh</button>
+        <button><i class="bx bx-book-add"></i> Giao bài tập</button>
+        <button><i class="bx bx-check"></i> Điểm danh</button>
+        <button><i class="bx bx-line-chart"></i> Xem báo cáo</button>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
